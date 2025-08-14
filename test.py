@@ -78,7 +78,7 @@ print(f"R-squared (R²) Score: {r2:.4f}")
 
 #plt.show()
 
-joblib.dump(linear_regression, 'my_model.pkl')
+#lib.dump(linear_regression, 'my_model.pkl')
 
 all_features = ['Hours_Studied', 'Attendance', 'Parental_Involvement',
         'Access_to_Resources', 'Extracurricular_Activities', 'Sleep_Hours',
